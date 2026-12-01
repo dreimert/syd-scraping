@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-01T21:04:38.082Z",
+    "resume": {
+      "formations": 0,
+      "sansCatalogue": 0,
+      "pdfs": 0,
+      "fiches": 0,
+      "anomaliesFaceAFace": 0,
+      "anomaliesTotal": 0,
+      "retelecharges": 0,
+      "echecs": 0
+    },
+    "evenements": []
+  },
+  {
     "date": "2026-11-30T13:40:54.064Z",
     "resume": {
       "formations": 0,
