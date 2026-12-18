@@ -1,6 +1,15 @@
 {
-  "date": "2026-12-17T09:50:55.129Z",
+  "date": "2026-12-18T09:36:40.713Z",
   "formations": {},
   "pdfs": {},
-  "echecs": []
+  "echecs": [
+    {
+      "url": "/fr/formation/catalogue",
+      "statut": 503
+    }
+  ],
+  "inaccessible": {
+    "url": "/fr/formation/catalogue",
+    "statut": 503
+  }
 }
